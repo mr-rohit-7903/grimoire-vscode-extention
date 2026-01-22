@@ -1,0 +1,21 @@
+# Dependency directories
+node_modules/
+
+# Build output
+out/
+dist/
+
+# Extension packages
+*.vsix
+
+# VS Code settings
+.vscode/
+.vscode-test/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log
+yarn-error.log

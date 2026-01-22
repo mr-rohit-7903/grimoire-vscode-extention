@@ -1,0 +1,35 @@
+{
+    "name": "grimoire",
+    "displayName": "Grimoire Language Support",
+    "description": "Syntax highlighting for Grimoire magic programming language",
+    "version": "1.0.0",
+    "publisher": "grimoire",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "contributes": {
+        "languages": [
+            {
+                "id": "grimoire",
+                "aliases": [
+                    "Grimoire",
+                    "grimoire"
+                ],
+                "extensions": [
+                    ".hex"
+                ],
+                "configuration": "./language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "grimoire",
+                "scopeName": "source.grimoire",
+                "path": "./syntaxes/grimoire.tmLanguage.json"
+            }
+        ]
+    }
+}
