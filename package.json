@@ -4,6 +4,7 @@
     "description": "Syntax highlighting and Mana effects for Grimoire magic programming language",
     "version": "1.0.0",
     "publisher": "grimoire",
+    "icon": "icon.png",
     "engines": {
         "vscode": "^1.60.0"
     },
